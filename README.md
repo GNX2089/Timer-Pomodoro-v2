@@ -1,17 +1,19 @@
-# pomodoro
+# 🍅 Pomodoro Timer
 
-A new Flutter project.
+Простое приложение для работы по методу Pomodoro.
 
-## Getting Started
+## ✨ Возможности
 
-This project is a starting point for a Flutter application.
+- ⏱️ **Таймер 25/5** — 25 минут работы, 5 минут отдыха
+- ▶️ **Управление** — запуск, пауза и сброс таймера
+- 📊 **Статистика** — подсчёт завершённых рабочих сессий
+- 🔔 **Уведомления** — оповещения о завершении интервала
+- 🎨 **Material Design 3** — современный интерфейс
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Установка
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+git clone https://github.com/GNX2089/Timer-Pomodoro-v2.git
+cd Timer-Pomodoro-v2
+flutter pub get
+flutter run
